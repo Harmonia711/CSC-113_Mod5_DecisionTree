@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Diagnosis System — CSC-113 Module 5</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Medical Diagnosis System</h1>
+    <p>CSC-113 · Module 5 Lab · Knowledge-Based Decision Tree</p>
+  </header>
+
+  <div class="layout">
+
+    <!-- ── Sidebar ──────────────────────────────── -->
+    <aside class="sidebar">
+
+      <div class="sidebar-section">
+        <h2>Patient Symptoms</h2>
+        <div id="load-error"></div>
+        <div id="symptom-form">
+          <!-- Injected by script.js -->
+        </div>
+        <div class="btn-row" style="margin-top:14px;">
+          <button id="diagnose-btn">Run Diagnosis</button>
+          <button id="reset-btn">Reset</button>
+        </div>
+
+        <div id="result-box" class="hidden">
+          <div class="result-label">Likely Diagnosis</div>
+          <div id="result-diagnosis"></div>
+          <div id="result-description"></div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h2>Path Taken</h2>
+        <div id="path-steps"></div>
+      </div>
+
+    </aside>
+
+    <!-- ── Main Panel ────────────────────────────── -->
+    <main class="main-panel">
+
+      <!-- Tab bar -->
+      <div class="tab-bar">
+        <button class="tab-btn active" data-tab="tree">Decision Tree</button>
+        <button class="tab-btn" data-tab="tests">Test Cases</button>
+      </div>
+
+      <!-- Tree tab -->
+      <div class="tab-panel active" id="tab-tree">
+        <div class="panel-label">Knowledge Base — Visual Tree</div>
+        <svg id="tree-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+      </div>
+
+      <!-- Test Cases tab -->
+      <div class="tab-panel" id="tab-tests">
+        <div class="panel-label">Automated Test Cases — Sample Patient Runs</div>
+        <div id="test-cases-list">
+          <!-- Injected by script.js -->
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+{
+  "tree": {
+    "id": "root",
+    "question": "Have you been fever-free in the past 3 days?",
+    "attribute": "attribute_1",
+    "yes": {
+      "id": "node_yes_1",
+      "question": "Do you have body aches or pains?",
+      "attribute": "attribute_2",
+      "yes": {
+        "id": "leaf_1",
+        "diagnosis": "Minor Cold",
+        "description": "Cold symptoms are usually milder than the symptoms of flu. People with colds are more likely to have a runny or stuffy nose. Colds generally do not result in serious health problems."
+      },
+      "no": {
+        "id": "leaf_2",
+        "diagnosis": "Seasonal Allergies",
+        "description": "Seasonal allergies are treated in a variety of ways. Most often, over-the-counter or prescription antihistamines help suppress the body’s immune response, providing relief from symptoms. Decongestants can be used to relieve congestion. Over-the-counter cough medications are commonly recommended as well. For people who need additional relief, antihistamine or steroidal nose sprays can be prescribed by your doctor. These help calm the body’s immune response to seasonal airborne allergens."
+      }
+    },
+    "no": {
+      "id": "node_no_1",
+      "question": "Are you able to breathe normally without shortness of breath or difficulty?",
+      "attribute": "attribute_3",
+      "yes": {
+        "id": "node_no_yes_1",
+        "question": "Are you experiencing headaches?",
+        "attribute": "attribute_4",
+        "yes": {
+          "id": "leaf_3",
+          "diagnosis": "Influenza (Flu)",
+          "description": "The signs and symptoms of flu can include fever or feeling feverish/chills, cough, sore throat, runny or stuffy nose, muscle or body aches, headaches, and fatigue (tiredness)."
+        },
+        "no": {
+          "id": "leaf_4",
+          "diagnosis": "Minor Cold",
+          "description": "Cold symptoms are usually milder than the symptoms of flu. People with colds are more likely to have a runny or stuffy nose. Colds generally do not result in serious health problems."
+        }
+      },
+      "no": {
+        "id": "leaf_5",
+        "diagnosis": "COVID-19",
+        "description": "You cannot tell the difference between flu and COVID-19 by the symptoms alone because many of the signs and symptoms are the same. Testing is needed to confirm a diagnosis. Having a medical professional administer a test that detects both flu and COVID-19 allows you to get diagnosed and treated for the specific virus you have more quickly. Getting treated early for COVID-19 and flu can reduce your risk of getting very sick. Testing can also reveal if someone has both flu and COVID-19 at the same time, although this is uncommon. People with flu and COVID-19 at the same time can have more severe illness than people with either flu or COVID-19 alone. Additionally, some people with COVID-19 may also be affected by Long COVID."
+      }
+    }
+  },
+  "testCases": [
+    {
+      "id": "case_1",
+      "label": "Joe Faith",
+      "notes": "",
+      "answers": {
+        "attribute_1": "yes",
+        "attribute_2": "yes",
+        "attribute_3": "yes",
+        "attribute_4": "no"
+      }
+    },
+    {
+      "id": "case_2",
+      "label": "Ethan Gardner",
+      "notes": "",
+      "answers": {
+        "attribute_1": "no",
+        "attribute_2": "yes",
+        "attribute_3": "no",
+        "attribute_4": "yes"
+      }
+    },
+    {
+      "id": "case_3",
+      "label": "Barack Obama",
+      "notes": "",
+      "answers": {
+        "attribute_1": "yes",
+        "attribute_2": "no",
+        "attribute_3": "yes",
+        "attribute_4": "no"
+      }
+    },
+    {
+      "id": "case_4",
+      "label": "Luke Skywalker",
+      "notes": "",
+      "answers": {
+        "attribute_1": "no",
+        "attribute_2": "no",
+        "attribute_3": "no",
+        "attribute_4": "no"
+      }
+    },
+    {
+      "id": "case_5",
+      "label": "Sam Altman",
+      "notes": "",
+      "answers": {
+        "attribute_1": "yes",
+        "attribute_2": "yes",
+        "attribute_3": "no",
+        "attribute_4": "yes"
+      }
+    }
+  ]
+}
